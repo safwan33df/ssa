@@ -1,1 +1,1 @@
-rebate-printable-note-largely.trycloudflare.com
+api.trycloudflare.com
